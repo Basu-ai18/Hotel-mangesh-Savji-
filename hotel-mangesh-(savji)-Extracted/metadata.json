@@ -1,0 +1,6 @@
+
+{
+  "name": "Hotel Mangesh (Savji) - Authentic Taste of Solapur",
+  "description": "A modern yet traditional restaurant website for Hotel Mangesh, specializing in authentic Savji cuisine from Solapur, featuring a rich warm palette and bold flavors.",
+  "requestFramePermissions": ["geolocation"]
+}
